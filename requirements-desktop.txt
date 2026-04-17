@@ -1,0 +1,4 @@
+# Desktop-only extras (for running desktop_app.py locally as a native window).
+# Streamlit Cloud doesn't need these.
+-r requirements.txt
+pywebview>=4.0

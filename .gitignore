@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Marker files (local only)
+.installed
+.installed.delete_me
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env secrets
+.env
+.env.local
+*.key
+
+# Claude Code
+.claude/
+
+# Backups / scratch
+*.bak
+test_write.txt
